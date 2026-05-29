@@ -5,18 +5,18 @@ const dataJurusan = {
         desc: "Kompetensi keahlian yang mempelajari proses bumi, eksplorasi sumber daya mineral, dan teknik pertambangan berkelanjutan.",
         kurikulum: ["Geologi Dasar", "Mineralogi & Petrologi", "Pemetaan Geologi", "Teknik Eksplorasi", "K3 Tambang"],
         prospek: ["Industri Pertambangan", "Konsultan Geoteknik", "Eksplorasi Migas", "Laboratorium Analisis"],
-        mainImg: "https://images.unsplash.com/photo-1578319439584-104c94d37305?w=800",
+        mainImg: "assets/img/Geologi.jpg",
         praktekImgs: [
             "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=400",
             "https://images.unsplash.com/photo-1531973576160-7125cd663d86?w=400"
         ],
         teachers: [
-            { name: "Ir. Ahmad Fauzi", role: "Ketua Jurusan", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200" },
-            { name: "Siti Rahma, S.T.", role: "Guru Produktif", img: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200" }
+            { name: "Nama Guru 1, S.T.", role: "Ketua Kompetensi Keahlian", img: "assets/img/guru_geologi_1.jpg" },
+            { name: "Nama Guru 2, S.Pd.", role: "Guru Produktif", img: "assets/img/guru_geologi_2.jpg" }
         ],
         alumni: [
-            { name: "Budi Santoso", company: "PT. Aneka Tambang", img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200" },
-            { name: "Dewi Lestari", company: "Pertamina Geothermal", img: "https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?w=200" }
+            { name: "Nama Lulusan Terbaik 1", company: "Nama Perusahaan / Universitas", img: "assets/img/alumni_geologi_1.jpg" },
+            { name: "Nama Lulusan Terbaik 2", company: "Nama Perusahaan / Universitas", img: "assets/img/alumni_geologi_2.jpg" }
         ]
     },
     tkro: {
@@ -24,18 +24,18 @@ const dataJurusan = {
         desc: "Fokus pada penguasaan teknologi otomotif, sistem mesin, kelistrikan, dan manajemen bengkel.",
         kurikulum: ["Dasar Otomotif", "Pemeliharaan Mesin", "Sasis & Pemindah Tenaga", "Kelistrikan Mobil", "Manajemen Bengkel"],
         prospek: ["Mekanik Bengkel Resmi", "Wirausaha Bengkel", "Industri Manufaktur", "Service Advisor"],
-        mainImg: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800",
+        mainImg: "assets/img/TKRO.jpg",
         praktekImgs: [
             "https://images.unsplash.com/photo-1504222490345-c075b6008014?w=400",
             "https://images.unsplash.com/photo-1530046339160-ce3e5b0c7a2f?w=400"
         ],
         teachers: [
-            { name: "Dedi Mulyadi, S.Pd.", role: "Ketua Jurusan", img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200" },
-            { name: "Eko Prasetyo, S.T.", role: "Guru Produktif", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" }
+            { name: "Nama Guru 1, S.T.", role: "Ketua Kompetensi Keahlian", img: "assets/img/guru_tkro_1.jpg" },
+            { name: "Nama Guru 2, S.Pd.", role: "Guru Produktif", img: "assets/img/guru_tkro_2.jpg" }
         ],
         alumni: [
-            { name: "Rizky Ramadhan", company: "Toyota Astra Motor", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" },
-            { name: "Agus Salim", company: "Wirausaha Bengkel", img: "https://images.unsplash.com/photo-1542909168-82c3e7fdca5c?w=200" }
+            { name: "Nama Lulusan Terbaik 1", company: "Nama Perusahaan / Universitas", img: "assets/img/alumni_tkro_1.jpg" },
+            { name: "Nama Lulusan Terbaik 2", company: "Nama Perusahaan / Universitas", img: "assets/img/alumni_tkro_2.jpg" }
         ]
     },
     tkj: {
@@ -49,15 +49,31 @@ const dataJurusan = {
             "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400"
         ],
         teachers: [
-            { name: "H. Ridwan, M.Kom.", role: "Ketua Jurusan", img: "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=200" },
-            { name: "Lani Wijaya, S.Kom.", role: "Guru Produktif", img: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200" }
+            { name: "Iwan Kurniawan S.pd.I", role: "Kepala Jurusan TKJ", img: "assets/img/Kepaala Jurusan.png" },
+            { name: "Nama Guru 2, S.Pd.", role: "Guru Produktif", img: "assets/img/guru_tkj_2.jpg" }
         ],
         alumni: [
-            { name: "Anisa Fitri", company: "Telkom Indonesia", img: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" },
-            { name: "Fajar Nugraha", company: "Startup IT Jakarta", img: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200" }
+            { name: "Agus Ikhsan Nurrohman", company: "PT ANAHEIM NIMBUS UNIVERSAL", img: "assets/img/Alumni_TKJ_2023.jpeg" },
+            { name: "Nama Lulusan Terbaik 2", company: "Nama Perusahaan / Universitas", img: "assets/img/alumni_tkj_2.jpg" }
         ]
     }
 };
+
+// Data Semua Guru (Daftar Guru Umum)
+const daftarGuru = [
+    { name: "Entep Zaky Hidayat, MT", role: "Kepala Sekolah", img: "assets/img/image.png" },
+    { name: "Iwan Kurniawan, S.pd,I", role: "Kepala Jurusan TKJ", img: "assets/img/Kepaala Jurusan.png" },
+    { name: "Nurhayati, ST", role: "Guru Produktif TKJ", img: "assets/img/Ibu nurhayati.png" },
+    { name: "Yuliani, S. PD", role: "Matematika", img: "assets/img/Ibu Yuliani.jpeg" },
+    { name: "Eva Puspita, SE", role: "KWU", img: "assets/img/image.png" },
+    { name: "Irvana ", role: "Mata Pelajaran", img: "assets/img/image.png" },
+    { name: "Imas Rohilah", role: "SI & PI", img: "assets/img/image.png" },
+    { name: "Abdul Ropi, S.pd,I", role: "Mata Pelajaran", img: "assets/img/image.png" },
+    { name: "Azkia", role: "Mata Pelajaran", img: "assets/img/image.png" },
+    { name: "Tami TamalaSari, S.pd,I", role: "PPKN & B.Inggris", img: "assets/img/image.png" },
+    { name: "H. Jenal Mutakin, S.ag", role: "PAI(Pembelajaran Agama Islam)", img: ""},
+    { name: "Sabila Arafah", role: "B.indonesia & Public Relation", img:""}
+];
 
 // Loading Screen
 window.addEventListener('load', () => {
@@ -68,7 +84,30 @@ window.addEventListener('load', () => {
             setTimeout(() => loader.style.display = 'none', 500);
         }, 800);
     }
+    
+    // Render Daftar Guru
+    renderGuru();
 });
+
+// Render Guru Function
+function renderGuru() {
+    const guruTrack = document.getElementById('guru-track');
+    if (!guruTrack) return;
+
+    // Create the cards HTML
+    const guruCardsHTML = daftarGuru.map(guru => `
+        <div class="guru-card">
+            <div class="guru-img-box">
+                <img src="${guru.img}" alt="${guru.name}">
+            </div>
+            <h3>${guru.name}</h3>
+            <p>${guru.role}</p>
+        </div>
+    `).join('');
+
+    // Inject twice for seamless infinite loop
+    guruTrack.innerHTML = guruCardsHTML + guruCardsHTML;
+}
 
 // Sticky Navbar & Back to Top
 const navbar = document.getElementById('navbar');

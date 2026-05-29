@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SMK Ma'arif Garut — Unggul, Berkarakter, Siap Kerja</title>
     
+    <!-- Favicon (Logo di Tab Browser) -->
+    <link rel="icon" type="image/png" href="assets/img/logo.png">
+    
     <!-- SEO Meta Tags -->
     <meta name="description" content="Website Resmi SMK Ma'arif Garut. Sekolah Menengah Kejuruan dengan jurusan Geologi Pertambangan, TKRO, dan TKJ. Mencetak lulusan kompeten dan islami.">
     <meta name="keywords" content="SMK Ma'arif Garut, SMK Garut, Sekolah Pertambangan Garut, PPDB SMK Ma'arif, Sekolah Ma'arif NU">
@@ -53,6 +56,7 @@
                 <ul class="nav-menu" id="nav-menu">
                     <li><a href="#home" class="nav-link active">Beranda</a></li>
                     <li><a href="#profil" class="nav-link">Profil</a></li>
+                    <li><a href="#guru" class="nav-link">Guru</a></li>
                     <li><a href="#jurusan" class="nav-link">Jurusan</a></li>
                     <li><a href="#fasilitas" class="nav-link">Fasilitas</a></li>
                     <li><a href="#ekstrakurikuler" class="nav-link">Ekskul</a></li>
@@ -110,17 +114,17 @@
                         <div class="kepsek-card">
                             <p>"Kami berkomitmen untuk memberikan pendidikan terbaik bagi putra-putri bangsa, membekali mereka dengan keterampilan teknis dan karakter yang kuat."</p>
                             <div class="kepsek-info">
-                                <div class="kepsek-img"><i class="fas fa-user-tie"></i></div>
-                                <div>
-                                    <strong>Acep Sundjana Djakaria</strong>
+                            <img src="assets/img/image.png" alt="Entep Zaky Hidayat, MT" style="width: 60px; height: 60px; min-width: 60px; min-height: 60px; border-radius: 50%; object-fit: cover;">
+                            <div>
+                                    <strong>Entep Zaky Hidayat, MT</strong>
                                     <p>Kepala Sekolah</p>
                                 </div>
                             </div>
                         </div>
                     </div>
                     <div class="profil-image">
-                        <img src="https://images.unsplash.com/photo-1541339907198-e08759df93f3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gedung Sekolah" style="width:100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
-                    </div>
+                    <img src="/assets/img/Upacara bendera (1).png" alt="Gedung Sekolah" style="width:100%; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+                </div>
                 </div>
 
                 <div class="stats-grid">
@@ -152,6 +156,21 @@
             </div>
         </section>
 
+        <!-- Guru Section -->
+        <section id="guru" class="section-padding" style="background: var(--white); overflow: hidden;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Daftar Guru</h2>
+                    <p>Tenaga pendidik profesional SMK Ma'arif Garut</p>
+                </div>
+            </div>
+            <div class="guru-slider">
+                <div id="guru-track" class="guru-track">
+                    <!-- Guru items will be injected by JS twice for infinite loop -->
+                </div>
+            </div>
+        </section>
+
         <!-- Jurusan Section -->
         <section id="jurusan" class="section-padding" style="background: var(--light-gray);">
             <div class="container">
@@ -161,9 +180,9 @@
                 </div>
                 <div class="jurusan-grid">
                     <!-- Geologi Pertambangan -->
-                    <div class="jurusan-card">
-                        <div class="jurusan-img" style="background-image: url('https://images.unsplash.com/photo-1578319439584-104c94d37305?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
-                        <div class="jurusan-card-content">
+                <div class="jurusan-card">
+                    <div class="jurusan-img" style="background-image: url('assets/img/Geologi.jpg');"></div>
+                    <div class="jurusan-card-content">
                             <h3>Geologi Pertambangan</h3>
                             <p>Mempelajari ilmu bumi, eksplorasi tambang, analisis batuan dan mineral untuk industri masa depan.</p>
                             <button class="btn btn-outline" onclick="showJurusanDetail('geologi')">Lihat Detail Jurusan</button>
